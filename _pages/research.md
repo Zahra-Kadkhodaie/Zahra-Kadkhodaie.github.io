@@ -15,7 +15,7 @@ author_profile: false
 }
 </style>
 
-I study how deep generative models learn image distributions, generalize beyond their training data, and develop useful internal representations. These projects connect the foundations of learned image densities to model evaluation and inverse problems. Select a question to read the project summary.
+I study how deep generative models learn image distributions, generalize beyond their training data, and develop useful internal representations. These projects connect the foundations of learned image densities to model evaluation and inverse problems. **Select a question to read the project summary.**
 
 <section class="research-theme">
 <h2><span class="emphasis-text">Learning and Sampling</span></h2>
@@ -80,12 +80,12 @@ I study how deep generative models learn image distributions, generalize beyond 
 <a class="research-card" href="/research/learning-optimal-linear-measurements-for-a-prior-embeded-in-a-denoiser/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
 <h3>Learning optimal linear measurements for a prior embeded in a denoiser</h3>
-<div class="research-question">What measurements are most useful for reconstructing an image under a learned prior?</div>
+<div class="research-question">Given a limited budget, what are the best linear measurements for reconstructing an image under a learned density of a diffusion model?</div>
 </a>
 <a class="research-card" href="/research/guided-sampling-from-a-texture-density-model/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
-<h3>Guided sampling from a texture density model</h3>
-<div class="research-question">How can sampling be guided through a learned texture density?</div>
+<h3>Feature-guided score diffusion for sampling conditional densities</h3>
+<div class="research-question">We use the representation of a diffusion model to guide its own sampling</div>
 </a>
 <a class="research-card" href="/research/A-generative-diffusion-model-reveals-V2s-representation-of-natural-images/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
