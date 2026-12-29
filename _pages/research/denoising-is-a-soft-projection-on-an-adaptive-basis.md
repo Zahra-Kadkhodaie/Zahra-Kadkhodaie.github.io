@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/denoising-is-a-soft-projection-on-an-adaptive-basis/
 title: "Denoising is a soft projection on an adaptive basis"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
