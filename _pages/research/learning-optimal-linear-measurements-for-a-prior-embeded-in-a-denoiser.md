@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/learning-optimal-linear-measurements-for-a-prior-embeded-in-a-denoiser/
 title: "Learning optimal linear measurements for a prior embeded in a denoiser"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
