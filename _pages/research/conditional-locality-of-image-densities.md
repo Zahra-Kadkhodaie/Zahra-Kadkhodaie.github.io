@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/conditional-locality-of-image-densities/
 title: "Conditional locality of image densities"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
