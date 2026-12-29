@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/learning-normalized-image-density-rather-than-the-score/
 title: "Learning normalized image density rather than the score"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
