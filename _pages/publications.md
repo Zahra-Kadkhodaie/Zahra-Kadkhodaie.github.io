@@ -29,7 +29,7 @@ You can also find my papers on my [Google Scholar profile]({{ site.author.google
 
 - **Zahra Kadkhodaie**, Florentin Guth, Stéphane Mallat, and Eero P. Simoncelli. <a class="paper-link" href="https://openreview.net/pdf?id=VZX2I_VVJKH">Learning multi-scale local conditional probability models of images</a>. *ICLR*, 2023. <span class="emphasis-text">Oral presentation (spotlight 🔦)</span>. <a class="project-link" href="https://github.com/LabForComputationalVision/local-probability-models-of-images">Project page</a>
 
-- Ali Davariashtiyani, **Zahra Kadkhodaie**, and Sara Kadkhodaei. Predicting synthesizability of crystalline materials via deep learning. *Communications Materials*, 2, 115, 2021.
+- Ali Davariashtiyani, **Zahra Kadkhodaie**, and Sara Kadkhodaei. <a class="paper-link" href="https://www.nature.com/articles/s43246-021-00219-x">Predicting synthesizability of crystalline materials via deep learning.</a> *Nature Communications Materials*, 2, 115, 2021.
 
 - **Zahra Kadkhodaie** and Eero P. Simoncelli. <a class="paper-link" href="https://proceedings.neurips.cc/paper/2021/hash/6e28943943dbed3c7f82fc05f269947a-Abstract.html">Stochastic Solutions for Linear Inverse Problems using the Prior Implicit in a Denoiser</a>. *NeurIPS*, 2021. First released on arXiv in July 2020.
 
