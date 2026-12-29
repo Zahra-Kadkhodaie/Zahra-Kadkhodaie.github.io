@@ -11,7 +11,15 @@ author_profile: false
 .page__content a.research-card:hover,
 .page__content a.research-card:focus,
 .page__content a.research-card:visited {
-  text-decoration: none;
+  text-decoration: none !important;
+  border-bottom: 0 !important;
+}
+
+.page__content a.research-card h3,
+.page__content a.research-card .research-question {
+  text-decoration: none !important;
+  border-bottom: 0 !important;
+}
 }
 </style>
 
