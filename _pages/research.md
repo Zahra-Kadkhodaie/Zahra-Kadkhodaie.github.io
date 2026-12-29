@@ -87,8 +87,8 @@ I study how deep generative models learn image distributions, generalize beyond 
 </a>
 <a class="research-card" href="/research/learning-optimal-linear-measurements-for-a-prior-embeded-in-a-denoiser/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
-<h3>Learning optimal linear measurements for a prior embeded in a denoiser</h3>
-<div class="research-question">Given a limited budget, what are the best linear measurements for reconstructing an image under a learned density of a diffusion model?</div>
+<h3>Generalized compressed sensing for image reconstruction with diffusion models</h3>
+<div class="research-question">Given a limited budget, what are the best linear measurements for reconstructing an image under a learned density?</div>
 </a>
 <a class="research-card" href="/research/guided-sampling-from-a-texture-density-model/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
