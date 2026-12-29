@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Stochastic solutions to linear inverse problems using diffusion models
 
 > **Research question:** Can a learned image prior solve general linear inverse problems?
 
