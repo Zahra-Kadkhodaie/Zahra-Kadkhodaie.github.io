@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Denoising is a soft projection on an adaptive basis
 
 > **Research question:** What basis does a neural denoiser use to preserve image structure and remove noise?
 
