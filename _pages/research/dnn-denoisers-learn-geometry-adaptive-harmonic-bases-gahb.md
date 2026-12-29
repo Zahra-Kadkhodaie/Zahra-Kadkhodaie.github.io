@@ -1,12 +1,12 @@
 ---
+layout: archive
 permalink: /research/dnn-denoisers-learn-geometry-adaptive-harmonic-bases-gahb/
 title: "DNN denoisers learn Geometry-adaptive harmonic bases (GAHB)"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
 
-# DNN denoisers learn Geometry-adaptive harmonic bases (GAHB)
 
 > **Research question:** What geometric harmonic patterns emerge inside a denoiser?
 
