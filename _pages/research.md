@@ -14,17 +14,17 @@ I study how deep generative models learn image distributions, generalize beyond 
 <section class="research-theme">
 <h2>Learning Image Density Models from Data</h2>
 <div class="research-grid">
-<a class="research-card" href="/research/learning-and-sampling-from-a-density-implicit-in-a-denoiser/">
+<a class="research-card" href="/research/learning-and-sampling-from-a-density-implicit-in-a-denoiser/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/manifold_diffusion2.png" alt="Figure for Learning and sampling from a density implicit in a denoiser" loading="lazy">
 <h3>Learning and sampling from a density implicit in a denoiser</h3>
 <div class="research-question">Can a denoiser reveal the image prior it learned—and let us sample from it?</div>
 </a>
-<a class="research-card" href="/research/learning-normalized-image-density-rather-than-the-score/">
+<a class="research-card" href="/research/learning-normalized-image-density-rather-than-the-score/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/diffusing_barrier_decorated.png" alt="Figure for Learning normalized image density rather than the score" loading="lazy">
 <h3>Learning normalized image density rather than the score</h3>
 <div class="research-question">Can we learn normalized image probabilities directly instead of only their score?</div>
 </a>
-<a class="research-card" href="/research/blind-denoising-diffusion-models/">
+<a class="research-card" href="/research/blind-denoising-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/bddm_fig.png" alt="Figure for blind denoising diffusion models comparing with standard diffusion models" loading="lazy">
 <h3>Denoising diffusion models without noise-conditioning</h3>
 <div class="research-question">Under what conditions we can remove noise conditioning from diffusion models? Can noise conditioning actually increase the sampling error?</div>
@@ -35,27 +35,27 @@ I study how deep generative models learn image distributions, generalize beyond 
 <section class="research-theme">
 <h2>Understanding and Evaluating Learned Density Models</h2>
 <div class="research-grid">
-<a class="research-card" href="/research/generalization-in-diffusion-models/">
+<a class="research-card" href="/research/generalization-in-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/transition_mem_gen.png" alt="Figure for Generalization in diffusion models" loading="lazy">
 <h3>Generalization in diffusion models</h3>
 <div class="research-question">How do diffusion models generalize beyond their training images?</div>
 </a>
-<a class="research-card" href="/research/denoising-is-a-soft-projection-on-an-adaptive-basis/">
+<a class="research-card" href="/research/denoising-is-a-soft-projection-on-an-adaptive-basis/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/svd_1.png" alt="Figure for Denoising is a soft projection on an adaptive basis" loading="lazy">
 <h3>Denoising is a soft projection on an adaptive basis</h3>
 <div class="research-question">What basis does a neural denoiser use to preserve image structure and remove noise?</div>
 </a>
-<a class="research-card" href="/research/dnn-denoisers-learn-geometry-adaptive-harmonic-bases-gahb/">
+<a class="research-card" href="/research/dnn-denoisers-learn-geometry-adaptive-harmonic-bases-gahb/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/github_fig2.png" alt="Figure for DNN denoisers learn Geometry-adaptive harmonic bases (GAHB)" loading="lazy">
 <h3>DNN denoisers learn Geometry-adaptive harmonic bases (GAHB)</h3>
 <div class="research-question">What geometric harmonic patterns emerge inside a denoiser?</div>
 </a>
-<a class="research-card" href="/research/conditional-locality-of-image-densities/">
+<a class="research-card" href="/research/conditional-locality-of-image-densities/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/wavelet_decom.png" alt="Figure for Conditional locality of image densities" loading="lazy">
 <h3>Conditional locality of image densities</h3>
 <div class="research-question">Can multiscale conditional locality explain how U-Nets learn image densities?</div>
 </a>
-<a class="research-card" href="/research/unsupervised-representation-learning-via-denoising/">
+<a class="research-card" href="/research/unsupervised-representation-learning-via-denoising/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/reps.001.png" alt="Figure for Unsupervised representation learning via denoising" loading="lazy">
 <h3>Unsupervised representation learning via denoising</h3>
 <div class="research-question">What semantic representations emerge from unconditional denoising?</div>
@@ -66,17 +66,17 @@ I study how deep generative models learn image distributions, generalize beyond 
 <section class="research-theme">
 <h2>Utilizing Learned Density Models to Solve Inverse Problems</h2>
 <div class="research-grid">
-<a class="research-card" href="/research/stochastic-solutions-to-linear-inverse-problems-using-diffusion-models/">
+<a class="research-card" href="/research/stochastic-solutions-to-linear-inverse-problems-using-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
 <h3>Stochastic solutions to linear inverse problems using diffusion models</h3>
 <div class="research-question">Can a learned image prior solve general linear inverse problems?</div>
 </a>
-<a class="research-card" href="/research/learning-optimal-linear-measurements-for-a-prior-embeded-in-a-denoiser/">
+<a class="research-card" href="/research/learning-optimal-linear-measurements-for-a-prior-embeded-in-a-denoiser/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
 <h3>Learning optimal linear measurements for a prior embeded in a denoiser</h3>
 <div class="research-question">What measurements are most useful for reconstructing an image under a learned prior?</div>
 </a>
-<a class="research-card" href="/research/guided-sampling-from-a-texture-density-model/">
+<a class="research-card" href="/research/guided-sampling-from-a-texture-density-model/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
 <h3>Guided sampling from a texture density model</h3>
 <div class="research-question">How can sampling be guided through a learned texture density?</div>
