@@ -1,7 +1,8 @@
 ---
+layout: archive
 title: "Can diffusion models sample without being told the noise level?"
 permalink: /research/blind-denoising-diffusion-models/
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
