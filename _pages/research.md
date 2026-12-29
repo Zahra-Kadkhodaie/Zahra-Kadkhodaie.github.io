@@ -19,15 +19,15 @@ I study how deep generative models learn image distributions, generalize beyond 
 <h3>Learning and sampling from a density implicit in a denoiser</h3>
 <div class="research-question">Can a denoiser reveal the image prior it learned—and let us sample from it?</div>
 </a>
-<a class="research-card" href="/research/learning-normalized-image-density-rather-than-the-score/" target="_blank" rel="noopener noreferrer">
-<img src="https://zahra-kadkhodaie.github.io/images/diffusing_barrier_decorated.png" alt="Figure for Learning normalized image density rather than the score" loading="lazy">
-<h3>Learning normalized image density rather than the score</h3>
-<div class="research-question">Can we learn normalized image probabilities directly instead of only their score?</div>
-</a>
 <a class="research-card" href="/research/blind-denoising-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/bddm_fig.png" alt="Figure for blind denoising diffusion models comparing with standard diffusion models" loading="lazy">
 <h3>Denoising diffusion models without noise-conditioning</h3>
 <div class="research-question">Under what conditions we can remove noise conditioning from diffusion models? Can noise conditioning actually increase the sampling error?</div>
+</a>
+<a class="research-card" href="/research/learning-normalized-image-density-rather-than-the-score/" target="_blank" rel="noopener noreferrer">
+<img src="https://zahra-kadkhodaie.github.io/images/diffusing_barrier_decorated.png" alt="Figure for Learning normalized image density rather than the score" loading="lazy">
+<h3>Learning normalized image density rather than the score</h3>
+<div class="research-question">Can we learn normalized image probabilities directly instead of only their score?</div>
 </a>  
 </div>
 </section>
