@@ -23,7 +23,7 @@ I use careful, controlled experiments to investigate how these perspectives info
 
 See my [Research page](/research/) for project summaries.
 
-I also help build a community around the scientific study of deep learning. I initiated and organized the [Workshop on Scientific Methods for Understanding Deep Learning](https://scienceofdlworkshop.github.io/).
+I also help build a community around the scientific study of deep learning. I initiated and co-organized a recurring workshop on [Scientific Methods for Understanding Deep Learning](https://scienceofdlworkshop.github.io/).
 
 <!-- I enjoy studying these complementary perspectives and seeing how they inform one another through careful and controlled **scientific** experimentation.  -->
 <!-- To advocate for I have initiated and organized Science of deep learning workshop, which you can see here [Workshop on Scientific Methods for Understanding Deep Learning](https://scienceofdlworkshop.github.io/) -->
