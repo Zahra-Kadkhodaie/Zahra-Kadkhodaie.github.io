@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/learning-and-sampling-from-a-density-implicit-in-a-denoiser/
 title: "Learning and sampling from a density implicit in a denoiser"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
