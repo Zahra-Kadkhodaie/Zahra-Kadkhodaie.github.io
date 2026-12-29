@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Learning optimal linear measurements for a prior embeded in a denoiser
 
 > **Research question:** What measurements are most useful for reconstructing an image under a learned prior?
 
