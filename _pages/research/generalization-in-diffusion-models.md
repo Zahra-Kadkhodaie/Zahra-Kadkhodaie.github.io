@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/generalization-in-diffusion-models/
 title: "Generalization in diffusion models"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
