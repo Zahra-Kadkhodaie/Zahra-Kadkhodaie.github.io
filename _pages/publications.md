@@ -7,7 +7,7 @@ author_profile: false
 ---
 
 <style>
-.paper-link { color: #8b3a3a; }
+.paper-link { color: #000080; }
 .project-link { color: #2f6f5e; }
 .paper-link:hover, .project-link:hover { text-decoration: underline; }
 .emphasis-text { color: #8b3a3a; }
