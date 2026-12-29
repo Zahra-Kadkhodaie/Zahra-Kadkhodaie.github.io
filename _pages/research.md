@@ -12,7 +12,7 @@ author_profile: false
 I study how deep generative models learn image distributions, generalize beyond their training data, and develop useful internal representations. These projects connect the foundations of learned image densities to model evaluation and inverse problems. Select a question to read the project summary.
 
 <section class="research-theme">
-<h2>Learning and Sampling</h2>
+<h2><span class="emphasis-text">Learning and Sampling</span></h2>
 <div class="research-grid">
 <a class="research-card" href="/research/learning-and-sampling-from-a-density-implicit-in-a-denoiser/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/manifold_diffusion2.png" alt="Figure for Learning and sampling from a density implicit in a denoiser" loading="lazy">
