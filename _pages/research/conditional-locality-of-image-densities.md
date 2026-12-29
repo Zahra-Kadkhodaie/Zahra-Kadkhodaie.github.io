@@ -6,7 +6,6 @@ author_profile: true
 
 [← Back to Research](/research/)
 
-# Conditional locality of image densities
 
 > **Research question:** Can multiscale conditional locality explain how U-Nets learn image densities?
 
