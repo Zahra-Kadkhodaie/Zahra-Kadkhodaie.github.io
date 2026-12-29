@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Can diffusion models sample without being told the noise level?
 
 Standard diffusion models receive the noise level as an input and follow a prescribed noise schedule during sampling. This setup assumes the model knows which noise level produced its current input. In high dimensions, even a small mismatch between the actual and assumed noise levels can make the model use the wrong score.
 
