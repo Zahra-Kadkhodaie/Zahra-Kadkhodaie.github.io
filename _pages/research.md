@@ -33,7 +33,7 @@ I study how deep generative models learn image distributions, generalize beyond 
 </section>
 
 <section class="research-theme">
-<h2>Understanding and Evaluating Learned Density Models</h2>
+<h2>Understanding and Evaluating Learned Densities in Diffusion Models</h2>
 <div class="research-grid">
 <a class="research-card" href="/research/generalization-in-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/transition_mem_gen.png" alt="Figure for Generalization in diffusion models" loading="lazy">
@@ -64,7 +64,7 @@ I study how deep generative models learn image distributions, generalize beyond 
 </section>
 
 <section class="research-theme">
-<h2>Utilizing Learned Density Models to Solve Inverse Problems</h2>
+<h2>Using diffusion models for solving real-world problems</h2>
 <div class="research-grid">
 <a class="research-card" href="/research/stochastic-solutions-to-linear-inverse-problems-using-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
