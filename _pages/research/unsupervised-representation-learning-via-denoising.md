@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Unsupervised representation learning via denoising
 
 > **Research question:** What semantic representations emerge from unconditional denoising?
 
