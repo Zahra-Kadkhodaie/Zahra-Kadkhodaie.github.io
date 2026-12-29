@@ -75,7 +75,7 @@ I study how deep generative models learn image distributions, generalize beyond 
 <a class="research-card" href="/research/stochastic-solutions-to-linear-inverse-problems-using-diffusion-models/" target="_blank" rel="noopener noreferrer">
 <img src="https://zahra-kadkhodaie.github.io/images/inverse_problems_fig.png" alt="Figure for inverse problems" loading="lazy">
 <h3>Stochastic solutions to linear inverse problems using diffusion models</h3>
-<div class="research-question">Can a learned image prior solve general linear inverse problems?</div>
+<div class="research-question">A conditional sampling algorithm for solving any linear inverse problems using blind diffusion models</div>
 </a>
 <a class="research-card" href="/research/learning-optimal-linear-measurements-for-a-prior-embeded-in-a-denoiser/" target="_blank" rel="noopener noreferrer">
 <span class="research-card-placeholder">Project summary</span>
