@@ -32,13 +32,13 @@ You can also find my papers on my [Google Scholar profile]({{ site.author.google
 
 - **Zahra Kadkhodaie** and Eero P. Simoncelli. <a class="paper-link" href="https://proceedings.neurips.cc/paper/2021/hash/6e28943943dbed3c7f82fc05f269947a-Abstract.html">Stochastic Solutions for Linear Inverse Problems using the Prior Implicit in a Denoiser</a>. *NeurIPS*, 2021. First released on arXiv in July 2020.
 
-- Sreyas Mohan<sup>*</sup>, <strong>Zahra Kadkhodaie<sup>*</sup></strong>, Eero P. Simoncelli, and Carlos Fernandez-Granda. <a class="paper-link" href="https://openreview.net/pdf?id=HJlSmC4FPS">Robust And Interpretable Blind Image Denoising Via Bias-Free Convolutional Neural Networks</a>. *ICLR*, 2020. <sup>*</sup>Equal contribution. <a class="project-link" href="https://github.com/LabForComputationalVision/bias_free_denoising">Project page</a>
+- Sreyas Mohan<sup>*</sup>, Zahra Kadkhodaie<sup>*</sup>, Eero P. Simoncelli, and Carlos Fernandez-Granda. <a class="paper-link" href="https://openreview.net/pdf?id=HJlSmC4FPS">Robust And Interpretable Blind Image Denoising Via Bias-Free Convolutional Neural Networks</a>. *ICLR*, 2020. <sup>*</sup>Equal contribution. <a class="project-link" href="https://github.com/LabForComputationalVision/bias_free_denoising">Project page</a>
 
 ## Preprints
 
 - Zeyu Yun, Alexander Belsten, Dasheng Bi, **Zahra Kadkhodaie**, Yubei Chen, and Bruno A. Olshausen. Toward a mechanistic understanding of inference in visual cortex and diffusion models. arXiv, July 2026.
 
-- <strong>Zahra Kadkhodaie<sup>*</sup></strong>, Aram-Alexandre Pooladian<sup>*</sup>, Sinho Chewi, and Eero P. Simoncelli. <a class="paper-link" href="https://arxiv.org/abs/2602.09639">Blind denoising diffusion models and the blessings of dimensionality</a>. arXiv, February 2026. <sup>*</sup>Equal contribution.
+- Zahra Kadkhodaie<sup>*</sup>, Aram-Alexandre Pooladian<sup>*</sup>, Sinho Chewi, and Eero P. Simoncelli. <a class="paper-link" href="https://arxiv.org/abs/2602.09639">Blind denoising diffusion models and the blessings of dimensionality</a>. arXiv, February 2026. <sup>*</sup>Equal contribution.
 
 - **Zahra Kadkhodaie**, Stéphane Mallat, and Eero P. Simoncelli. <a class="paper-link" href="https://arxiv.org/abs/2410.11646">Feature-guided score diffusion for sampling conditional densities</a>. arXiv, 2024.
 
@@ -48,7 +48,7 @@ You can also find my papers on my [Google Scholar profile]({{ site.author.google
 
 - Neel Agarwal, Gabriel Yancy, **Zahra Kadkhodaie**, Justin D. Lieber, J. Anthony Movshon, and Eero P. Simoncelli. A generative diffusion model reveals V2’s representation of natural images. *Annual Meeting of the Vision Sciences Society (VSS)*, 2026.
 
-- <strong>Zahra Kadkhodaie<sup>*</sup></strong>, Aram-Alexandre Pooladian<sup>*</sup>, Sinho Chewi, and Eero P. Simoncelli. Blind denoising diffusion models and adaptive sampling algorithms. *ICML 2026 FoGen Workshop*, 2026. <sup>*</sup>Equal contribution.
+- Zahra Kadkhodaie<sup>*</sup>, Aram-Alexandre Pooladian<sup>*</sup>, Sinho Chewi, and Eero P. Simoncelli. Blind denoising diffusion models and adaptive sampling algorithms. *ICML 2026 FoGen Workshop*, 2026. <sup>*</sup>Equal contribution.
 
 - **Zahra Kadkhodaie**, Florentin Guth, Eero P. Simoncelli, and Stéphane Mallat. Strong generalization in diffusion models. *NeurIPS 2023 Diffusion Workshop*, 2023.
 
@@ -56,7 +56,7 @@ You can also find my papers on my [Google Scholar profile]({{ site.author.google
 
 - **Zahra Kadkhodaie** and Eero P. Simoncelli. Solving Linear Inverse Problems using the Prior Implicit in a Denoiser. *NeurIPS 2020 Deep Inverse Workshop*, 2020.
 
-- <strong>Zahra Kadkhodaie<sup>*</sup></strong>, Sreyas Mohan<sup>*</sup>, Eero P. Simoncelli, and Carlos Fernandez-Granda. Interpretable and Robust Blind Image Denoising with Bias-Free Convolutional Neural Networks. *NeurIPS 2019 Deep Inverse Workshop*, 2019. <sup>*</sup>Equal contribution.
+- Zahra Kadkhodaie<sup>*</sup>, Sreyas Mohan<sup>*</sup>, Eero P. Simoncelli, and Carlos Fernandez-Granda. Interpretable and Robust Blind Image Denoising with Bias-Free Convolutional Neural Networks. *NeurIPS 2019 Deep Inverse Workshop*, 2019. <sup>*</sup>Equal contribution.
 
 ## PhD Thesis
 
