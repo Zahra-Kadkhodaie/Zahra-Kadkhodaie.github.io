@@ -6,13 +6,13 @@ author_profile: false
 ---
 
 <style>
-.research-theme{margin:2.2em 0 3em}.research-theme > h2{font-size:1.8em}.research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1em}.research-card{display:block;border:1px solid #ddd;border-radius:8px;padding:1em;color:inherit;text-decoration:none;transition:box-shadow .15s,transform .15s}.research-card:hover{box-shadow:0 4px 16px #0002;transform:translateY(-2px);text-decoration:none}.research-card img{display:block;width:100%;height:145px;object-fit:contain;margin-bottom:.8em}.research-card h3{margin:.25em 0;font-size:1.05em}.research-card-placeholder{display:flex;height:145px;align-items:center;justify-content:center;background:#f4f4f4;margin-bottom:.8em}.research-question{font-size:.95em;line-height:1.45}
+.research-theme{margin:2.2em 0 3em}.research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1em}.research-card{display:block;border:1px solid #ddd;border-radius:8px;padding:1em;color:inherit;text-decoration:none;transition:box-shadow .15s,transform .15s}.research-card:hover{box-shadow:0 4px 16px #0002;transform:translateY(-2px);text-decoration:none}.research-card img{display:block;width:100%;height:145px;object-fit:contain;margin-bottom:.8em}.research-card h3{margin:.25em 0;font-size:1.05em}.research-card-placeholder{display:flex;height:145px;align-items:center;justify-content:center;background:#f4f4f4;margin-bottom:.8em}.research-question{font-size:.95em;line-height:1.45}
 </style>
 
 I study how deep generative models learn image distributions, generalize beyond their training data, and develop useful internal representations. These projects connect the foundations of learned image densities to model evaluation and inverse problems. Select a question to read the project summary.
 
 <section class="research-theme">
-<h2>Learning Image Density Models from Data and sampling from them (a.k.a Diffusion models)</h2>
+<h2>Learning Image Density Models from Data</h2>
 <div class="research-grid">
 <a class="research-card" href="/research/learning-and-sampling-from-a-density-implicit-in-a-denoiser/">
 <img src="https://zahra-kadkhodaie.github.io/images/manifold_diffusion2.png" alt="Figure for Learning and sampling from a density implicit in a denoiser" loading="lazy">
