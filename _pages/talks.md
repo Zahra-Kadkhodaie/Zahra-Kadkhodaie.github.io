@@ -2,7 +2,7 @@
 layout: archive
 title: "Selected Talks"
 permalink: /talks/
-author_profile: true
+author_profile: false
 ---
 **Global Selection, Local Completion: a probabilistic anatomy of diffusion models**
 - Learning Compact Representations: Theory & Applications at <a href= "https://asilomarssc.org/" target="_blank"> Asilomar Conference</a>, CA -- Oct 2026
