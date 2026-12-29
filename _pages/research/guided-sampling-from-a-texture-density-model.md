@@ -2,7 +2,7 @@
 layout: archive
 permalink: /research/guided-sampling-from-a-texture-density-model/
 title: "Guided sampling from a texture density model"
-author_profile: fasle
+author_profile: false
 ---
 
 [← Back to Research](/research/)
