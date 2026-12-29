@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/unsupervised-representation-learning-via-denoising/
 title: "Unsupervised representation learning via denoising"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
