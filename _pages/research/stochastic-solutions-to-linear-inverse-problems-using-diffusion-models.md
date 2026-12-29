@@ -1,7 +1,8 @@
 ---
+layout: archive
 permalink: /research/stochastic-solutions-to-linear-inverse-problems-using-diffusion-models/
 title: "Stochastic solutions to linear inverse problems using diffusion models"
-author_profile: true
+author_profile: false
 ---
 
 [← Back to Research](/research/)
