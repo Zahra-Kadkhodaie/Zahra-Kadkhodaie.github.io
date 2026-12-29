@@ -81,5 +81,10 @@ I study how deep generative models learn image distributions, generalize beyond 
 <h3>Guided sampling from a texture density model</h3>
 <div class="research-question">How can sampling be guided through a learned texture density?</div>
 </a>
+<a class="research-card" href="/research/A-generative-diffusion-model-reveals-V2s-representation-of-natural-images/" target="_blank" rel="noopener noreferrer">
+<span class="research-card-placeholder">Project summary</span>
+<h3>A generative diffusion model reveals V2’s representation of natural images</h3>
+<div class="research-question">How to generate targeted stimuli to study V2 neurons?</div>
+</a>  
 </div>
 </section>
