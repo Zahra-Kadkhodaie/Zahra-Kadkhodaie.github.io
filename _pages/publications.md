@@ -10,6 +10,7 @@ author_profile: false
 .paper-link { color: #8b3a3a; }
 .project-link { color: #2f6f5e; }
 .paper-link:hover, .project-link:hover { text-decoration: underline; }
+.emphasis-text { color: #4a6380; }
 </style>
 
 {% if site.author.googlescholar %}
@@ -24,9 +25,9 @@ You can also find my papers on my [Google Scholar profile]({{ site.author.google
 
 - Ling-Qi Zhang, **Zahra Kadkhodaie**, Eero P. Simoncelli, and David H. Brainard. <a class="paper-link" href="https://openreview.net/pdf?id=lmHh4FmPWZ">Generalized Compressed Sensing for Image Reconstruction with Diffusion Probabilistic Models</a>. *TMLR*, 2025 (J2C, ICLR 2026). <a class="project-link" href="https://github.com/lingqiz/optimal-measurement">Project page</a>
 
-- **Zahra Kadkhodaie**, Florentin Guth, Eero P. Simoncelli, and Stéphane Mallat. <a class="paper-link" href="https://openreview.net/pdf?id=ANvmVS2Yr0">Generalization in diffusion models arises from geometry-adaptive harmonic representations</a>. *ICLR*, 2024. **Outstanding Paper Award.** <a class="project-link" href="https://github.com/LabForComputationalVision/memorization_generalization_in_diffusion_models">Project page</a>
+- **Zahra Kadkhodaie**, Florentin Guth, Eero P. Simoncelli, and Stéphane Mallat. <a class="paper-link" href="https://openreview.net/pdf?id=ANvmVS2Yr0">Generalization in diffusion models arises from geometry-adaptive harmonic representations</a>. *ICLR*, 2024. <span class="emphasis-text"> **Outstanding Paper Award.** </span> <a class="project-link" href="https://github.com/LabForComputationalVision/memorization_generalization_in_diffusion_models">Project page</a>
 
-- **Zahra Kadkhodaie**, Florentin Guth, Stéphane Mallat, and Eero P. Simoncelli. <a class="paper-link" href="https://openreview.net/pdf?id=VZX2I_VVJKH">Learning multi-scale local conditional probability models of images</a>. *ICLR*, 2023. Oral presentation (spotlight). <a class="project-link" href="https://github.com/LabForComputationalVision/local-probability-models-of-images">Project page</a>
+- **Zahra Kadkhodaie**, Florentin Guth, Stéphane Mallat, and Eero P. Simoncelli. <a class="paper-link" href="https://openreview.net/pdf?id=VZX2I_VVJKH">Learning multi-scale local conditional probability models of images</a>. *ICLR*, 2023. <span style="color: #4a6380;">Oral presentation (spotlight)</span>. <a class="project-link" href="https://github.com/LabForComputationalVision/local-probability-models-of-images">Project page</a>
 
 - Ali Davariashtiyani, **Zahra Kadkhodaie**, and Sara Kadkhodaei. Predicting synthesizability of crystalline materials via deep learning. *Communications Materials*, 2, 115, 2021.
 
