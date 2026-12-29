@@ -6,7 +6,6 @@ author_profile: true
 
 [← Back to Research](/research/)
 
-# Learning and sampling from a density implicit in a denoiser
 
 > **Research question:** Can a denoiser reveal the image prior it learned—and let us sample from it?
 
