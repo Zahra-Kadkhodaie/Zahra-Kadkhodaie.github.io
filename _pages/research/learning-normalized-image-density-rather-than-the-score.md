@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Learning normalized image density rather than the score
 
 > **Research question:** Can we learn normalized image probabilities directly instead of only their score?
 
