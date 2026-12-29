@@ -7,10 +7,10 @@ author_profile: false
 ---
 
 <style>
-.paper-link { color: #333333;}
-.project-link { color: #000080; }
+.paper-link { color: #001219;} 
+.project-link { color: #0A9396; }
 .paper-link:hover, .project-link:hover { text-decoration: underline; }
-.emphasis-text { color: #8b3a3a; }
+.emphasis-text { color: #9B2226; }
 </style>
 
 {% if site.author.googlescholar %}
