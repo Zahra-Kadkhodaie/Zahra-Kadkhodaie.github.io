@@ -7,7 +7,6 @@ author_profile: false
 
 [← Back to Research](/research/)
 
-# Generalization in diffusion models
 
 > **Research question:** How do diffusion models generalize beyond their training images?
 
